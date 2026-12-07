@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T20:00:53.018Z",
+  "generatedAt": "2026-12-07T06:56:16.294Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-06T20:00:26.173Z",
+      "checkedAt": "2026-12-07T06:55:46.555Z",
       "online": true,
-      "latencyMs": 1074,
+      "latencyMs": 1021,
       "error": null,
       "apiOk": true,
       "pricingOk": false,
@@ -24,7 +24,7 @@
         {
           "label": "大陆备用域名",
           "online": true,
-          "latencyMs": 1063
+          "latencyMs": 1119
         }
       ],
       "dataStale": false,
@@ -32,7 +32,7 @@
     },
     {
       "id": "justdowork",
-      "checkedAt": "2026-12-06T20:00:26.178Z",
+      "checkedAt": "2026-12-07T06:55:46.560Z",
       "online": false,
       "latencyMs": null,
       "error": "timeout",
@@ -55,9 +55,9 @@
     },
     {
       "id": "rawchat",
-      "checkedAt": "2026-12-06T20:00:26.178Z",
+      "checkedAt": "2026-12-07T06:55:46.560Z",
       "online": true,
-      "latencyMs": 383,
+      "latencyMs": 171,
       "error": null,
       "apiOk": true,
       "pricingOk": false,
@@ -78,9 +78,9 @@
     },
     {
       "id": "matrix",
-      "checkedAt": "2026-12-06T20:00:26.178Z",
+      "checkedAt": "2026-12-07T06:55:46.560Z",
       "online": true,
-      "latencyMs": 2219,
+      "latencyMs": 1693,
       "error": null,
       "apiOk": true,
       "pricingOk": false,
@@ -101,7 +101,7 @@
     },
     {
       "id": "tabitoken",
-      "checkedAt": "2026-12-06T20:00:26.662Z",
+      "checkedAt": "2026-12-07T06:55:47.061Z",
       "online": false,
       "latencyMs": null,
       "error": "HTTP 525",
@@ -124,7 +124,7 @@
     },
     {
       "id": "gorouter",
-      "checkedAt": "2026-12-06T20:00:27.082Z",
+      "checkedAt": "2026-12-07T06:55:47.518Z",
       "online": false,
       "latencyMs": null,
       "error": "timeout",
@@ -147,9 +147,9 @@
     },
     {
       "id": "supxh",
-      "checkedAt": "2026-12-06T20:00:29.214Z",
+      "checkedAt": "2026-12-07T06:55:49.419Z",
       "online": true,
-      "latencyMs": 377,
+      "latencyMs": 662,
       "error": null,
       "apiOk": true,
       "pricingOk": false,
@@ -170,9 +170,9 @@
     },
     {
       "id": "seekai",
-      "checkedAt": "2026-12-06T20:00:29.383Z",
+      "checkedAt": "2026-12-07T06:55:49.831Z",
       "online": true,
-      "latencyMs": 237,
+      "latencyMs": 320,
       "error": null,
       "apiOk": false,
       "pricingOk": false,
@@ -193,9 +193,9 @@
     },
     {
       "id": "nofx",
-      "checkedAt": "2026-12-06T20:00:29.656Z",
+      "checkedAt": "2026-12-07T06:55:50.200Z",
       "online": true,
-      "latencyMs": 933,
+      "latencyMs": 1203,
       "error": null,
       "apiOk": false,
       "pricingOk": false,
@@ -216,9 +216,9 @@
     },
     {
       "id": "kktoken",
-      "checkedAt": "2026-12-06T20:00:30.083Z",
+      "checkedAt": "2026-12-07T06:55:50.624Z",
       "online": true,
-      "latencyMs": 695,
+      "latencyMs": 782,
       "error": null,
       "apiOk": false,
       "pricingOk": false,
@@ -239,7 +239,7 @@
     },
     {
       "id": "vsllm",
-      "checkedAt": "2026-12-06T20:00:30.602Z",
+      "checkedAt": "2026-12-07T06:55:51.420Z",
       "online": true,
       "latencyMs": 194,
       "error": null,
@@ -276,47 +276,12 @@
       ],
       "models": [
         {
-          "name": "glm-5.3-flash-max",
-          "protocols": [],
-          "inputPerMTok": 0.0005
-        },
-        {
-          "name": "gpt-5.5",
-          "protocols": [],
-          "inputPerMTok": 0.005
-        },
-        {
-          "name": "gemini-3.6-flash-high",
-          "protocols": [],
-          "inputPerMTok": 0.0025
-        },
-        {
-          "name": "glm",
-          "protocols": [],
-          "inputPerMTok": 1
-        },
-        {
-          "name": "qwen3.8-max",
-          "protocols": [],
-          "inputPerMTok": 0.015
-        },
-        {
-          "name": "auto-claude",
-          "protocols": [],
-          "inputPerMTok": 0.0025
-        },
-        {
-          "name": "claude-haiku-4-5-20251001",
-          "protocols": [],
-          "inputPerMTok": 0.001
-        },
-        {
-          "name": "claude-opus-4-8",
+          "name": "claude-opus-5",
           "protocols": [],
           "inputPerMTok": 0.01
         },
         {
-          "name": "gemini-3.1-flash-lite",
+          "name": "deepseek-flash",
           "protocols": [],
           "inputPerMTok": 0.0005
         },
@@ -326,189 +291,9 @@
           "inputPerMTok": 0.001
         },
         {
-          "name": "glm-5.3-flash",
-          "protocols": [],
-          "inputPerMTok": 0.001
-        },
-        {
-          "name": "gpt-5.5-openai-compact",
-          "protocols": [],
-          "inputPerMTok": 0.05
-        },
-        {
-          "name": "gpt-5.6-terra",
-          "protocols": [],
-          "inputPerMTok": 0.005
-        },
-        {
-          "name": "claude-haiku-5-5",
-          "protocols": [],
-          "inputPerMTok": 0.0005
-        },
-        {
-          "name": "gemini-4-argon",
-          "protocols": [],
-          "inputPerMTok": 0.002
-        },
-        {
-          "name": "gpt-5.3-codex-spark",
-          "protocols": [],
-          "inputPerMTok": 0.0005
-        },
-        {
-          "name": "grok-composer-2.5-fast",
-          "protocols": [],
-          "inputPerMTok": 0.015
-        },
-        {
           "name": "claude-sonnet-5",
           "protocols": [],
           "inputPerMTok": 0.0025
-        },
-        {
-          "name": "gemini-3.1-flash-lite-preview",
-          "protocols": [],
-          "inputPerMTok": null
-        },
-        {
-          "name": "gemini-3.5-flash",
-          "protocols": [],
-          "inputPerMTok": 0.0025
-        },
-        {
-          "name": "grok-4.5",
-          "protocols": [],
-          "inputPerMTok": 0.005
-        },
-        {
-          "name": "grok-4.7",
-          "protocols": [],
-          "inputPerMTok": 0.005
-        },
-        {
-          "name": "claude-opus-5",
-          "protocols": [],
-          "inputPerMTok": 0.01
-        },
-        {
-          "name": "deepseek-v4.1-flash-官方",
-          "protocols": [],
-          "inputPerMTok": 0.0005
-        },
-        {
-          "name": "gemini-3.1-pro-request",
-          "protocols": [],
-          "inputPerMTok": null
-        },
-        {
-          "name": "gemini-3.1-pro-request-antigravity",
-          "protocols": [],
-          "inputPerMTok": 0.005
-        },
-        {
-          "name": "gemini-3.7-flash-api",
-          "protocols": [],
-          "inputPerMTok": 0.001
-        },
-        {
-          "name": "gpt-5.4-mini",
-          "protocols": [],
-          "inputPerMTok": 0.001
-        },
-        {
-          "name": "gpt-5.6-luna",
-          "protocols": [],
-          "inputPerMTok": 0.001
-        },
-        {
-          "name": "grok-build-0.1",
-          "protocols": [],
-          "inputPerMTok": 0.015
-        },
-        {
-          "name": "claude-sonnet-4-6",
-          "protocols": [],
-          "inputPerMTok": 0.0025
-        },
-        {
-          "name": "glm-5.3",
-          "protocols": [],
-          "inputPerMTok": 0.0025
-        },
-        {
-          "name": "claude-opus-4-5-20251101",
-          "protocols": [],
-          "inputPerMTok": 0.01
-        },
-        {
-          "name": "gemini-3-flash-preview",
-          "protocols": [],
-          "inputPerMTok": null
-        },
-        {
-          "name": "gemini-3.8-flash-api",
-          "protocols": [],
-          "inputPerMTok": 0.001
-        },
-        {
-          "name": "glm-5.4",
-          "protocols": [],
-          "inputPerMTok": 0.0025
-        },
-        {
-          "name": "auto-gemini",
-          "protocols": [],
-          "inputPerMTok": 0.0005
-        },
-        {
-          "name": "claude-sonnet-5-5",
-          "protocols": [],
-          "inputPerMTok": 0.0025
-        },
-        {
-          "name": "gemini-4-hydrogen",
-          "protocols": [],
-          "inputPerMTok": 0.001
-        },
-        {
-          "name": "gpt-5.4",
-          "protocols": [],
-          "inputPerMTok": 0.005
-        },
-        {
-          "name": "MiniMax-M2.7",
-          "protocols": [],
-          "inputPerMTok": 0.0015
-        },
-        {
-          "name": "MiniMax-M3.1-Flash",
-          "protocols": [],
-          "inputPerMTok": 0.0005
-        },
-        {
-          "name": "deepseek-v4.1-flash",
-          "protocols": [],
-          "inputPerMTok": 0.0001
-        },
-        {
-          "name": "kimi-k3",
-          "protocols": [],
-          "inputPerMTok": 0.005
-        },
-        {
-          "name": "kimi-k3.1-pro",
-          "protocols": [],
-          "inputPerMTok": 0.005
-        },
-        {
-          "name": "MiniMax-M3",
-          "protocols": [],
-          "inputPerMTok": 0.0001
-        },
-        {
-          "name": "qwen3.7-plus",
-          "protocols": [],
-          "inputPerMTok": 0.001
         },
         {
           "name": "gemini-3-flash-preview-request",
@@ -516,12 +301,62 @@
           "inputPerMTok": null
         },
         {
-          "name": "gemini-3.5-flash-lite",
+          "name": "qwen4-max",
+          "protocols": [],
+          "inputPerMTok": 0.015
+        },
+        {
+          "name": "claude-opus-5-5",
+          "protocols": [],
+          "inputPerMTok": 0.01
+        },
+        {
+          "name": "auto-gemini",
           "protocols": [],
           "inputPerMTok": 0.0005
         },
         {
-          "name": "gpt-5.6-sol",
+          "name": "deepseek-v4-flash",
+          "protocols": [],
+          "inputPerMTok": 0.00025
+        },
+        {
+          "name": "glm",
+          "protocols": [],
+          "inputPerMTok": 1
+        },
+        {
+          "name": "gemini-3-flash-preview",
+          "protocols": [],
+          "inputPerMTok": null
+        },
+        {
+          "name": "gpt-5.4",
+          "protocols": [],
+          "inputPerMTok": 0.005
+        },
+        {
+          "name": "gpt-5.5-openai-compact",
+          "protocols": [],
+          "inputPerMTok": 0.05
+        },
+        {
+          "name": "qwen3.7-plus",
+          "protocols": [],
+          "inputPerMTok": 0.001
+        },
+        {
+          "name": "gemini-3.1-pro-request",
+          "protocols": [],
+          "inputPerMTok": null
+        },
+        {
+          "name": "gpt-5.3-codex-spark",
+          "protocols": [],
+          "inputPerMTok": 0.0005
+        },
+        {
+          "name": "qwen3.8-max",
           "protocols": [],
           "inputPerMTok": 0.015
         },
@@ -531,14 +366,9 @@
           "inputPerMTok": 0.025
         },
         {
-          "name": "claude-opus-5-5",
+          "name": "codex-auto-review",
           "protocols": [],
-          "inputPerMTok": 0.01
-        },
-        {
-          "name": "deepseek-v4-flash",
-          "protocols": [],
-          "inputPerMTok": 0.00025
+          "inputPerMTok": 0.001
         },
         {
           "name": "deepseek-v4-pro",
@@ -546,19 +376,114 @@
           "inputPerMTok": 0.0005
         },
         {
-          "name": "grok-4.6",
+          "name": "glm-5.4",
+          "protocols": [],
+          "inputPerMTok": 0.0025
+        },
+        {
+          "name": "gpt-5.6-terra",
           "protocols": [],
           "inputPerMTok": 0.005
         },
         {
-          "name": "qwen4-max",
+          "name": "gemini-4-argon",
+          "protocols": [],
+          "inputPerMTok": 0.002
+        },
+        {
+          "name": "gemini-4-carbon",
+          "protocols": [],
+          "inputPerMTok": 0.001
+        },
+        {
+          "name": "MiniMax-M2.7",
+          "protocols": [],
+          "inputPerMTok": 0.0015
+        },
+        {
+          "name": "gemini-3.1-flash-lite",
+          "protocols": [],
+          "inputPerMTok": 0.0005
+        },
+        {
+          "name": "gemini-3.5-flash",
+          "protocols": [],
+          "inputPerMTok": 0.0025
+        },
+        {
+          "name": "glm-5.3-flash",
+          "protocols": [],
+          "inputPerMTok": 0.001
+        },
+        {
+          "name": "kimi-k3.1-pro",
+          "protocols": [],
+          "inputPerMTok": 0.005
+        },
+        {
+          "name": "claude-sonnet-5-5",
+          "protocols": [],
+          "inputPerMTok": 0.0025
+        },
+        {
+          "name": "gemini-3.1-pro-request-antigravity",
+          "protocols": [],
+          "inputPerMTok": 0.005
+        },
+        {
+          "name": "glm-5.3",
+          "protocols": [],
+          "inputPerMTok": 0.0025
+        },
+        {
+          "name": "gemini-4-hydrogen",
+          "protocols": [],
+          "inputPerMTok": 0.001
+        },
+        {
+          "name": "gpt-5.6-luna",
+          "protocols": [],
+          "inputPerMTok": 0.001
+        },
+        {
+          "name": "claude-opus-4-5-20251101",
+          "protocols": [],
+          "inputPerMTok": 0.01
+        },
+        {
+          "name": "gpt-5.4-openai-compact",
+          "protocols": [],
+          "inputPerMTok": 0.05
+        },
+        {
+          "name": "gpt-5.6-sol",
           "protocols": [],
           "inputPerMTok": 0.015
         },
         {
-          "name": "claude-opus-4-6",
+          "name": "grok-composer-2.5-fast",
           "protocols": [],
-          "inputPerMTok": 0.01
+          "inputPerMTok": 0.015
+        },
+        {
+          "name": "MiniMax-M2.5",
+          "protocols": [],
+          "inputPerMTok": null
+        },
+        {
+          "name": "auto-claude",
+          "protocols": [],
+          "inputPerMTok": 0.0025
+        },
+        {
+          "name": "claude-haiku-5-5",
+          "protocols": [],
+          "inputPerMTok": 0.0005
+        },
+        {
+          "name": "gemini-3.8-flash-api",
+          "protocols": [],
+          "inputPerMTok": 0.001
         },
         {
           "name": "gemini-4-neon",
@@ -571,24 +496,29 @@
           "inputPerMTok": null
         },
         {
-          "name": "MiniMax-M4",
+          "name": "grok-4.5",
           "protocols": [],
-          "inputPerMTok": 0.025
+          "inputPerMTok": 0.005
         },
         {
-          "name": "deepseek-flash",
+          "name": "grok-4.6",
           "protocols": [],
-          "inputPerMTok": 0.0005
+          "inputPerMTok": 0.005
         },
         {
-          "name": "gpt-5.4-openai-compact",
-          "protocols": [],
-          "inputPerMTok": 0.05
-        },
-        {
-          "name": "codex-auto-review",
+          "name": "claude-haiku-4-5-20251001",
           "protocols": [],
           "inputPerMTok": 0.001
+        },
+        {
+          "name": "claude-opus-4-6",
+          "protocols": [],
+          "inputPerMTok": 0.01
+        },
+        {
+          "name": "deepseek-v4.1-flash-官方",
+          "protocols": [],
+          "inputPerMTok": 0.0005
         },
         {
           "name": "gemini-3.8-flash",
@@ -596,19 +526,89 @@
           "inputPerMTok": 0.001
         },
         {
+          "name": "glm-5.3-flash-max",
+          "protocols": [],
+          "inputPerMTok": 0.0005
+        },
+        {
+          "name": "gpt-5.4-mini",
+          "protocols": [],
+          "inputPerMTok": 0.001
+        },
+        {
+          "name": "gpt-5.5",
+          "protocols": [],
+          "inputPerMTok": 0.005
+        },
+        {
+          "name": "deepseek-v4.1-flash",
+          "protocols": [],
+          "inputPerMTok": 0.0001
+        },
+        {
+          "name": "gemini-3.1-flash-lite-preview",
+          "protocols": [],
+          "inputPerMTok": null
+        },
+        {
+          "name": "gemini-3.7-flash-api",
+          "protocols": [],
+          "inputPerMTok": 0.001
+        },
+        {
+          "name": "MiniMax-M3",
+          "protocols": [],
+          "inputPerMTok": 0.0001
+        },
+        {
+          "name": "MiniMax-M3.1-Flash",
+          "protocols": [],
+          "inputPerMTok": 0.0005
+        },
+        {
+          "name": "claude-sonnet-4-6",
+          "protocols": [],
+          "inputPerMTok": 0.0025
+        },
+        {
+          "name": "claude-opus-4-8",
+          "protocols": [],
+          "inputPerMTok": 0.01
+        },
+        {
+          "name": "gemini-3.5-flash-lite",
+          "protocols": [],
+          "inputPerMTok": 0.0005
+        },
+        {
+          "name": "grok-4.7",
+          "protocols": [],
+          "inputPerMTok": 0.005
+        },
+        {
+          "name": "grok-build-0.1",
+          "protocols": [],
+          "inputPerMTok": 0.015
+        },
+        {
+          "name": "kimi-k3",
+          "protocols": [],
+          "inputPerMTok": 0.005
+        },
+        {
+          "name": "MiniMax-M4",
+          "protocols": [],
+          "inputPerMTok": 0.025
+        },
+        {
+          "name": "gemini-3.6-flash-high",
+          "protocols": [],
+          "inputPerMTok": 0.0025
+        },
+        {
           "name": "gemini-3.8-flash-antigravity",
           "protocols": [],
           "inputPerMTok": 0.001
-        },
-        {
-          "name": "gemini-4-carbon",
-          "protocols": [],
-          "inputPerMTok": 0.001
-        },
-        {
-          "name": "MiniMax-M2.5",
-          "protocols": [],
-          "inputPerMTok": null
         }
       ],
       "modelsCount": 67,
@@ -618,9 +618,9 @@
     },
     {
       "id": "docode",
-      "checkedAt": "2026-12-06T20:00:30.820Z",
+      "checkedAt": "2026-12-07T06:55:51.422Z",
       "online": true,
-      "latencyMs": 936,
+      "latencyMs": 7070,
       "error": null,
       "apiOk": true,
       "pricingOk": false,
@@ -660,9 +660,9 @@
     },
     {
       "id": "true-sota",
-      "checkedAt": "2026-12-06T20:00:31.187Z",
+      "checkedAt": "2026-12-07T06:55:51.960Z",
       "online": true,
-      "latencyMs": 24,
+      "latencyMs": 34,
       "error": null,
       "apiOk": false,
       "pricingOk": false,
@@ -683,9 +683,9 @@
     },
     {
       "id": "hcnsec",
-      "checkedAt": "2026-12-06T20:00:31.259Z",
+      "checkedAt": "2026-12-07T06:55:52.048Z",
       "online": true,
-      "latencyMs": 3349,
+      "latencyMs": 6452,
       "error": null,
       "apiOk": true,
       "pricingOk": false,
@@ -725,9 +725,9 @@
     },
     {
       "id": "vyceai",
-      "checkedAt": "2026-12-06T20:00:34.516Z",
+      "checkedAt": "2026-12-07T06:56:00.217Z",
       "online": true,
-      "latencyMs": 401,
+      "latencyMs": 313,
       "error": null,
       "apiOk": false,
       "pricingOk": false,
@@ -748,9 +748,9 @@
     },
     {
       "id": "chatanywhere",
-      "checkedAt": "2026-12-06T20:00:34.961Z",
+      "checkedAt": "2026-12-07T06:56:00.456Z",
       "online": true,
-      "latencyMs": 1256,
+      "latencyMs": 1315,
       "error": null,
       "apiOk": false,
       "pricingOk": false,
@@ -771,14 +771,14 @@
     },
     {
       "id": "long-ai",
-      "checkedAt": "2026-12-06T20:00:37.291Z",
+      "checkedAt": "2026-12-07T06:56:00.573Z",
       "online": true,
-      "latencyMs": 444,
+      "latencyMs": 384,
       "error": null,
       "apiOk": true,
       "pricingOk": false,
       "systemName": "Long的AI",
-      "version": "",
+      "version": "v0.0.0",
       "registerOpen": true,
       "passwordRegister": false,
       "checkinEnabled": false,
@@ -813,7 +813,7 @@
     },
     {
       "id": "conduit",
-      "checkedAt": "2026-12-06T20:00:37.971Z",
+      "checkedAt": "2026-12-07T06:56:01.256Z",
       "online": false,
       "latencyMs": null,
       "error": "timeout",
@@ -836,9 +836,9 @@
     },
     {
       "id": "arena-hero",
-      "checkedAt": "2026-12-06T20:00:38.339Z",
+      "checkedAt": "2026-12-07T06:56:01.845Z",
       "online": true,
-      "latencyMs": 312,
+      "latencyMs": 321,
       "error": null,
       "apiOk": false,
       "pricingOk": false,
